@@ -1,0 +1,6 @@
+{
+  "name": "Virtual PC Builder IT Essentials",
+  "description": "Phần mềm mô phỏng lắp ráp máy tính tương tác trực quan 3D theo chuẩn Cisco IT Essentials, hỗ trợ phòng thí nghiệm cấu hình tự do và ngân hàng câu hỏi trắc nghiệm kiến thức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
